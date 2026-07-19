@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Lev 👋
 
-<!--
-**Lev-Mykhailiuk/Lev-Mykhailiuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Physics undergraduate at Aristotle University of Thessaloniki (AUTh), Greece.
 
-Here are some ideas to get you started:
+My interests lie at the intersection of physics, mathematics, and scientific programming. I enjoy using computational methods to solve physical and mathematical problems while continuously improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎓 Academic Background
+
+**Mathematics**
+- Calculus (single and multivariable)
+- Linear Algebra
+- Vector Calculus
+- Analytic Geometry
+
+**Physics**
+- Classical Mechanics
+- Electricity & Magnetism
+- Waves
+- Fluid Mechanics
+- Thermodynamics
+- Experimental Physics
+
+---
+
+## 💻 Programming
+
+- ANSI C
+- Git & GitHub
+
+Currently learning software development and numerical methods for scientific computing.
+
+---
+
+## 🎯 Interests
+
+- Computational Physics
+- Scientific Computing
+- Numerical Methods
+- Mathematical Modeling
+- Physics Simulations
+
+---
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Modern C
+- Python for Scientific Computing
+- Numerical Analysis
+
+---
+
+> *"Physics is written in the language of mathematics."* — Galileo Galilei
